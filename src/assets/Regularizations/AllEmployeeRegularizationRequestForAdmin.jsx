@@ -152,7 +152,7 @@ const actionModalRef = useRef(null);
       setLoading(true);
       const token = localStorage.getItem("accessToken");
       const res = await axios.get(
-        "https://info-backend-omega.vercel.app/attendance/regularization/all",
+        "https://info-backend-nine.vercel.app/attendance/regularization/all",
         {
           headers: { Authorization: `Bearer ${token}` },
         },
@@ -231,7 +231,7 @@ const actionModalRef = useRef(null);
     const token = localStorage.getItem("accessToken");
 
     const res = await axios.put(
-      `https://info-backend-omega.vercel.app/attendance/regularization/${id}/status`,
+      `https://info-backend-nine.vercel.app/attendance/regularization/${id}/status`,
       {
         status,
         actionReason: actionReason.trim(),

@@ -53,7 +53,7 @@ function Header({ user, handleLogout, notifications, fetchNotifications}) {
                   user?.image
                     ? user.image.startsWith("http")
                       ? user.image
-                      : `https://info-backend-omega.vercel.app/uploads/${user.image}`
+                      : `https://info-backend-nine.vercel.app/uploads/${user.image}`
                     : "/myprofile.jpg"
                 }
                 alt="Profile"
@@ -74,7 +74,7 @@ function Header({ user, handleLogout, notifications, fetchNotifications}) {
                       user?.image
                         ? user.image.startsWith("http")
                           ? user.image
-                          : `https://info-backend-omega.vercel.app/uploads/${user.image}`
+                          : `https://info-backend-nine.vercel.app/uploads/${user.image}`
                         : "/myprofile.jpg"
                     }
                     alt="Profile"

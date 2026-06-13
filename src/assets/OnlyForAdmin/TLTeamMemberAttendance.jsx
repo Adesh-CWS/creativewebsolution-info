@@ -134,7 +134,7 @@ const [selectedAbsentEmployee, setSelectedAbsentEmployee] = useState(null);
         setLoading(true);
         const token = localStorage.getItem("accessToken");
         const authAxios = axios.create({
-          baseURL: "https://info-backend-omega.vercel.app",
+          baseURL: "https://info-backend-nine.vercel.app",
           headers: { Authorization: `Bearer ${token}` },
         });
 
@@ -458,7 +458,7 @@ const fetchLateCheckInHistory = async () => {
     const token = localStorage.getItem("accessToken");
 
     const res = await axios.get(
-      "https://info-backend-omega.vercel.app/attendance/late-checkins",
+      "https://info-backend-nine.vercel.app/attendance/late-checkins",
       {
         params: {
           from: lateFromDate || undefined,
@@ -2316,7 +2316,7 @@ textField: {
   const token = localStorage.getItem("accessToken");
 
   const leaveRes = await axios.get(
-    "https://info-backend-omega.vercel.app/attendance/on-leave-employees",
+    "https://info-backend-nine.vercel.app/attendance/on-leave-employees",
     {
       params: {
         date: leaveDate || undefined,
@@ -2346,7 +2346,7 @@ onClick={async () => {
   const token = localStorage.getItem("accessToken");
 
   const leaveRes = await axios.get(
-    "https://info-backend-omega.vercel.app/attendance/on-leave-employees",
+    "https://info-backend-nine.vercel.app/attendance/on-leave-employees",
     {
       headers: {
         Authorization: `Bearer ${token}`,

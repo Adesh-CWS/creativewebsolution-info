@@ -156,7 +156,7 @@ const [phone, setPhone] = useState("");
 
   const fetchJobs = async () => {
     try {
-      const res = await fetch("https://info-backend-omega.vercel.app/api/jobs/");
+      const res = await fetch("https://info-backend-nine.vercel.app/api/jobs/");
       const data = await res.json();
       setJobs(data);
     } catch (err) {
@@ -167,7 +167,7 @@ const [phone, setPhone] = useState("");
   const fetchAppliedJobs = async () => {
     try {
       const res = await fetch(
-        `https://info-backend-omega.vercel.app/api/apply/employee/${user._id}?applicantType=inhouse`,
+        `https://info-backend-nine.vercel.app/api/apply/employee/${user._id}?applicantType=inhouse`,
       );
 
       if (!res.ok) throw new Error("Failed to fetch applied jobs");
@@ -183,7 +183,7 @@ const [phone, setPhone] = useState("");
   const fetchRefferedJobs = async () => {
     try {
       const res = await fetch(
-        `https://info-backend-omega.vercel.app/api/apply/employee/${user._id}?applicantType=referral`,
+        `https://info-backend-nine.vercel.app/api/apply/employee/${user._id}?applicantType=referral`,
       );
 
       if (!res.ok) throw new Error("Failed to fetch applied jobs");
@@ -197,7 +197,7 @@ const [phone, setPhone] = useState("");
     }
   };
   const createApplication = (formData) =>
-    axios.post("https://info-backend-omega.vercel.app/api/apply", formData, {
+    axios.post("https://info-backend-nine.vercel.app/api/apply", formData, {
       headers: { "Content-Type": "multipart/form-data" },
     });
 

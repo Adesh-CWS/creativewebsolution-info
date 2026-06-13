@@ -691,7 +691,7 @@ const AddEmployee = () => {
       });
 
       const res = await axios.post(
-        "https://info-backend-omega.vercel.app/admin/add-employee",
+        "https://info-backend-nine.vercel.app/admin/add-employee",
         payload,
         {
           headers: { "Content-Type": "multipart/form-data" },

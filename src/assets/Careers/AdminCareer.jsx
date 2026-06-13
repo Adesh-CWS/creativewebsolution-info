@@ -80,7 +80,7 @@ function AdminCareer({ user }) {
 
   const fetchJobs = async () => {
     try {
-      const res = await fetch("https://info-backend-omega.vercel.app/api/jobs/");
+      const res = await fetch("https://info-backend-nine.vercel.app/api/jobs/");
       const data = await res.json();
       setJobs(data);
     } catch (err) {
@@ -283,14 +283,14 @@ function AdminCareer({ user }) {
       let res;
       if (editJobId) {
         res = await axios.put(
-          `https://info-backend-omega.vercel.app/api/jobs/${editJobId}`,
+          `https://info-backend-nine.vercel.app/api/jobs/${editJobId}`,
           payload,
           { headers: { "Content-Type": "application/json" } },
         );
         await fetchJobs();
       } else {
         const res = await axios.post(
-          "https://info-backend-omega.vercel.app/api/jobs/",
+          "https://info-backend-nine.vercel.app/api/jobs/",
           payload,
           { headers: { "Content-Type": "application/json" } },
         );
@@ -375,7 +375,7 @@ function AdminCareer({ user }) {
     if (e) e.stopPropagation(); 
     if (!window.confirm("Are you sure you want to delete this job?")) return;
     try {
-      await axios.delete(`https://info-backend-omega.vercel.app/api/jobs/${id}`);
+      await axios.delete(`https://info-backend-nine.vercel.app/api/jobs/${id}`);
       setJobs((prev) => prev.filter((t) => t._id !== id));
       setFilteredJobs((prev) => prev.filter((t) => t._id !== id));
 
@@ -478,7 +478,7 @@ temp.sort((a, b) => {
   const getApplicantsInfo = async (jobId) => {
     try {
       setLoadingApplicants(true);
-      const res = await fetch(`https://info-backend-omega.vercel.app/api/apply/job/${jobId}`, {
+      const res = await fetch(`https://info-backend-nine.vercel.app/api/apply/job/${jobId}`, {
         method: "GET",
         headers: {
           "Content-Type": "application/json",
@@ -588,7 +588,7 @@ const resetFilters = () => {
   console.log("applicants ", applicants);
   async function handleStatusChange(applicationId, newStatus) {
     try {
-      await axios.put(`https://info-backend-omega.vercel.app/api/apply/${applicationId}`, {
+      await axios.put(`https://info-backend-nine.vercel.app/api/apply/${applicationId}`, {
         status: newStatus,
       });
 

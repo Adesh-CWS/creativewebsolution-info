@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "https://info-backend-omega.vercel.app/api",
+  baseURL: "https://info-backend-nine.vercel.app/api",
 });
 
 API.interceptors.request.use(

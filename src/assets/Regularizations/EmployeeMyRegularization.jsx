@@ -81,7 +81,7 @@ const location = useLocation();
     const fetchRequests = async () => {
       try {
         const res = await axios.get(
-          `https://info-backend-omega.vercel.app/attendance/regularization/my/${employeeId}`,
+          `https://info-backend-nine.vercel.app/attendance/regularization/my/${employeeId}`,
         );
         // ✅ Sort newest first (based on createdAt or request date)
         // 🔒 STRICT last 3 months (rolling window)
@@ -182,7 +182,7 @@ const location = useLocation();
 
     try {
       await axios.delete(
-        `https://info-backend-omega.vercel.app/attendance/regularization/${id}`,
+        `https://info-backend-nine.vercel.app/attendance/regularization/${id}`,
       );
       setRequests(requests.filter((req) => req._id !== id));
     } catch (err) {

@@ -38,7 +38,7 @@ const totalPages = Math.ceil(
   const fetchLoginHistory = async () => {
     try {
       const res = await axios.get(
-        "https://info-backend-omega.vercel.app/save-login-location"
+        "https://info-backend-nine.vercel.app/save-login-location"
       );
 
       setLoginHistory(res.data);

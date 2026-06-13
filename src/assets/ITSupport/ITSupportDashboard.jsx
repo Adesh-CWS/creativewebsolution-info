@@ -1348,7 +1348,7 @@ textField: {
                     ? selectedTicket.attachment.map((file, i) => (
                         <div key={i}>
                           <a
-                            href={`https://info-backend-omega.vercel.app/uploads/${file}`}
+                            href={`https://info-backend-nine.vercel.app/uploads/${file}`}
                             download
                             className="btn btn-sm btn-outline-primary ms-2"
                           >

@@ -153,7 +153,7 @@ const isModalOpen = !!selected || showResumeModal;
     const token = localStorage.getItem("accessToken");
     try {
       const res = await fetch(
-        `https://info-backend-omega.vercel.app/interviews/manager/${managerId}`,
+        `https://info-backend-nine.vercel.app/interviews/manager/${managerId}`,
         {
           headers: {
             "Content-Type": "application/json",
@@ -181,7 +181,7 @@ const isModalOpen = !!selected || showResumeModal;
     try {
       const token = localStorage.getItem("accessToken");
       const res = await fetch(
-        `https://info-backend-omega.vercel.app/interviews/managerUpdate/${selected._id}`,
+        `https://info-backend-nine.vercel.app/interviews/managerUpdate/${selected._id}`,
         {
           method: "PUT",
           body: JSON.stringify({

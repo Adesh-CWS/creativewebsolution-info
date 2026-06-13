@@ -104,7 +104,7 @@ function Resignation() {
     setLoading(true);
     try {
       const token = getToken();
-      const response = await axios.get("https://info-backend-omega.vercel.app/resignation", {
+      const response = await axios.get("https://info-backend-nine.vercel.app/resignation", {
         headers: {
           Authorization: `Bearer ${token}`,
         },
@@ -179,7 +179,7 @@ function Resignation() {
       };
 
       const response = await axios.put(
-        `https://info-backend-omega.vercel.app/resignation/${selected.originalData.resignationId}`,
+        `https://info-backend-nine.vercel.app/resignation/${selected.originalData.resignationId}`,
         payload,
         {
           headers: {

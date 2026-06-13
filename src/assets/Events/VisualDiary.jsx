@@ -53,7 +53,7 @@ const VisualDiary = () => {
  
   useEffect(() => {
     axios
-      .get("https://info-backend-omega.vercel.app/api/gallery")
+      .get("https://info-backend-nine.vercel.app/api/gallery")
       .then((res) => {
         setGallery(res.data || []);
         setLoading(false);

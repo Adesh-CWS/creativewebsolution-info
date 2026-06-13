@@ -1,7 +1,7 @@
 import React, { useEffect, useState, useRef } from "react";
 import axios from "axios";
 
-const API_URL = "https://info-backend-omega.vercel.app/api/gallery";
+const API_URL = "https://info-backend-nine.vercel.app/api/gallery";
 
 const CATEGORY_OPTIONS = [
   "Rewards & Recognition",

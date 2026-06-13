@@ -34,7 +34,7 @@ function EmployeeProfileForAdmin({ employee: stateEmployee }) {
         try {
           const token = localStorage.getItem("accessToken");
           const res = await axios.get(
-            `https://info-backend-omega.vercel.app/getEmployee/${empId}`,
+            `https://info-backend-nine.vercel.app/getEmployee/${empId}`,
             {
               headers: { Authorization: `Bearer ${token}` },
             },
@@ -429,7 +429,7 @@ if (name.startsWith("bankDetails.")) {
       });
 
       await axios.put(
-        `https://info-backend-omega.vercel.app/employees/${employee._id || empId}`,
+        `https://info-backend-nine.vercel.app/employees/${employee._id || empId}`,
         data,
         {
           headers: {
@@ -443,7 +443,7 @@ if (name.startsWith("bankDetails.")) {
       setIsEditing(false);
 
       const updated = await axios.get(
-        `https://info-backend-omega.vercel.app/getEmployee/${employee._id || empId}`,
+        `https://info-backend-nine.vercel.app/getEmployee/${employee._id || empId}`,
         {
           headers: { Authorization: `Bearer ${token}` },
         },
@@ -533,7 +533,7 @@ if (name.startsWith("bankDetails.")) {
 
     const url = fileName.startsWith("http")
       ? fileName
-      : `https://info-backend-omega.vercel.app/uploads/${fileName}`;
+      : `https://info-backend-nine.vercel.app/uploads/${fileName}`;
 
     const fileType = getFileType(fileName);
 
@@ -572,7 +572,7 @@ if (name.startsWith("bankDetails.")) {
     try {
       const token = localStorage.getItem("accessToken");
       const res = await axios.delete(
-        `https://info-backend-omega.vercel.app/deleteEmployee/${id}`,
+        `https://info-backend-nine.vercel.app/deleteEmployee/${id}`,
         {
           headers: { Authorization: `Bearer ${token}` },
         },
@@ -624,7 +624,7 @@ if (name.startsWith("bankDetails.")) {
                   src={
                     employee?.image?.startsWith("http")
                       ? employee.image
-                      : `https://info-backend-omega.vercel.app/uploads/${employee.image}`
+                      : `https://info-backend-nine.vercel.app/uploads/${employee.image}`
                   }
                   alt="Profile Preview"
                   style={{
@@ -1196,7 +1196,7 @@ if (name.startsWith("bankDetails.")) {
                       href={
                         employee[field]?.startsWith("http")
                           ? employee[field]
-                          : `https://info-backend-omega.vercel.app/uploads/${employee[field]}`
+                          : `https://info-backend-nine.vercel.app/uploads/${employee[field]}`
                       }
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1227,7 +1227,7 @@ if (name.startsWith("bankDetails.")) {
 
                 ) : employee.bankDetails?.passbookPdf ? (
                   <a
-                    href={`https://info-backend-omega.vercel.app/uploads/${employee.bankDetails.passbookPdf}`}
+                    href={`https://info-backend-nine.vercel.app/uploads/${employee.bankDetails.passbookPdf}`}
                     target="_blank"
                     rel="noopener noreferrer"
                   >

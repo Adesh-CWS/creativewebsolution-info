@@ -9,7 +9,7 @@ function HolidaysCalendar() {
   useEffect(() => {
     const fetchHolidays = async () => {
       try {
-        const res = await axios.get("https://info-backend-omega.vercel.app/holidays");
+        const res = await axios.get("https://info-backend-nine.vercel.app/holidays");
         // Map holidays to FullCalendar event format
         const events = res.data.map(h => ({
           title: h.name,

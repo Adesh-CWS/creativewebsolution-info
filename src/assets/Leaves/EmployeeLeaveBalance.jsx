@@ -10,7 +10,7 @@ function EmployeeLeaveBalance({ user, fetchNotifications}) {
   useEffect(() => {
     if (!user?._id) return;
     axios
-      .get(`https://info-backend-omega.vercel.app/leave/${user._id}`)
+      .get(`https://info-backend-nine.vercel.app/leave/${user._id}`)
       .then((res) => setBalance(res.data))
       .catch((err) => console.error(err));
   }, [user, refresh]);

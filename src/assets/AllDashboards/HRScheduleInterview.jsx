@@ -20,7 +20,7 @@ const isToday = (date) => {
     today.getDate() === selected.getDate()
   );
 };
-const BASE_URL = "https://info-backend-omega.vercel.app";
+const BASE_URL = "https://info-backend-nine.vercel.app";
 
 const HRScheduleInterview = ({user}) => {
   const [showForm, setShowForm] = useState(false);
@@ -155,7 +155,7 @@ const [downloadUrl, setDownloadUrl] = useState("");
   
   useEffect(() => {
     axios
-      .get("https://info-backend-omega.vercel.app/allEmp")
+      .get("https://info-backend-nine.vercel.app/allEmp")
       .then((res) => {
         if (res.data.success) setEmployees(res.data.employees);
       })
@@ -164,7 +164,7 @@ const [downloadUrl, setDownloadUrl] = useState("");
 
   const fetchAllInterviews = () => {
     axios
-      .get("https://info-backend-omega.vercel.app/interviews")
+      .get("https://info-backend-nine.vercel.app/interviews")
       .then((res) => {
         if (res.data.success) {
           setAllInterviews(res.data.interviews);
@@ -209,7 +209,7 @@ useEffect(() => {
 
     try {
       const res = await axios.delete(
-        `https://info-backend-omega.vercel.app/interviewsDelete/${id}`,
+        `https://info-backend-nine.vercel.app/interviewsDelete/${id}`,
       );
 
       if (res.data.success) {
@@ -248,7 +248,7 @@ useEffect(() => {
     console.log("form data",formData)
     try {
       const res = await axios.put(
-        `https://info-backend-omega.vercel.app/interviewsUpdate/${id}`,
+        `https://info-backend-nine.vercel.app/interviewsUpdate/${id}`,
         formData, {
         headers: {
           "Content-Type": "multipart/form-data",
@@ -498,7 +498,7 @@ if (
     }
     const token = localStorage.getItem("accessToken");
     axios
-      .post("https://info-backend-omega.vercel.app/schedule-interview", formPayload, {
+      .post("https://info-backend-nine.vercel.app/schedule-interview", formPayload, {
         headers: {
           "Content-Type": "multipart/form-data",
           Authorization: `Bearer ${token}`

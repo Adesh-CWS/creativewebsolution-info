@@ -10,7 +10,7 @@ function AdminWeeklyOffSetup() {
     const fetchWeeklyOff = async () => {
       try {
         const res = await axios.get(
-          `https://info-backend-omega.vercel.app/admin/weeklyoff/${year}`,
+          `https://info-backend-nine.vercel.app/admin/weeklyoff/${year}`,
         );
         setSaturdays(res.data?.data?.saturdays || []);
       } catch (err) {
@@ -29,7 +29,7 @@ function AdminWeeklyOffSetup() {
 
   const saveWeeklyOff = async () => {
     try {
-      await axios.post("https://info-backend-omega.vercel.app/admin/weeklyoff", {
+      await axios.post("https://info-backend-nine.vercel.app/admin/weeklyoff", {
         year,
         saturdays,
       });

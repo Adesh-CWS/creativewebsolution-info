@@ -1,6 +1,6 @@
 import React, { useEffect, useState, useRef } from "react";
 import axios from "axios";
-const API_BASE = "https://info-backend-omega.vercel.app";
+const API_BASE = "https://info-backend-nine.vercel.app";
 const STORAGE_KEY = "hr_policy";
 const ACK_KEY = "policy_ack_employee";
 
@@ -147,7 +147,7 @@ useEffect(() => {
   const fetchEmployeeAcknowledgements = async () => {
     try {
       const res = await axios.get(
-        `https://info-backend-omega.vercel.app/policy/employee-ack/${employeeId}`
+        `https://info-backend-nine.vercel.app/policy/employee-ack/${employeeId}`
       );
 
       if (res.data.success) {
@@ -167,7 +167,7 @@ useEffect(() => {
       }
 
       const res = await axios.post(
-        "https://info-backend-omega.vercel.app/policy/acknowledge",
+        "https://info-backend-nine.vercel.app/policy/acknowledge",
         {
           policyId,
           employeeId,

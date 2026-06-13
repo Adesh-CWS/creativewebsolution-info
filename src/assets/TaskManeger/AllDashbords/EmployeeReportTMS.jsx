@@ -66,7 +66,7 @@ function EmployeeReportTMS({ employeeId }) {
     if (!employeeId) return;
 
     axios
-      .get(`https://info-backend-omega.vercel.app/tasks/assigned/${employeeId}`)
+      .get(`https://info-backend-nine.vercel.app/tasks/assigned/${employeeId}`)
       .then((res) => {
         const apiTasks = res.data.tasks.map((task) => ({
           _id: task._id,
@@ -282,7 +282,7 @@ function EmployeeReportTMS({ employeeId }) {
       setLoadingProjects(true);
 
       const res = await axios.get(
-        `https://info-backend-omega.vercel.app/projects/employee/${employeeId}`,
+        `https://info-backend-nine.vercel.app/projects/employee/${employeeId}`,
       );
 
       if (res.data.success) {
@@ -306,7 +306,7 @@ function EmployeeReportTMS({ employeeId }) {
   const fetchDelayedTasks = async () => {
     try {
       setLoadingDelayedTasks(true);
-      const res = await axios.get(`https://info-backend-omega.vercel.app/tasks/assigned/${employeeId}`);
+      const res = await axios.get(`https://info-backend-nine.vercel.app/tasks/assigned/${employeeId}`);
   
       if (res.data.tasks) {
         const today = new Date();
@@ -341,7 +341,7 @@ function EmployeeReportTMS({ employeeId }) {
       setLoadingUpcomingTasks(true);
 
       const res = await axios.get(
-        `https://info-backend-omega.vercel.app/api/tasks/employee/${employeeId}/upcoming-tasks`,
+        `https://info-backend-nine.vercel.app/api/tasks/employee/${employeeId}/upcoming-tasks`,
       );
 
       if (res.data.success) {
@@ -374,7 +374,7 @@ function EmployeeReportTMS({ employeeId }) {
       setLoadingTeam(true);
 
       const res = await axios.get(
-        `https://info-backend-omega.vercel.app/api/employee/${employeeId}/teams`,
+        `https://info-backend-nine.vercel.app/api/employee/${employeeId}/teams`,
       );
 
       if (res.data.success) {

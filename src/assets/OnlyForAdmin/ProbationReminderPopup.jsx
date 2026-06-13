@@ -17,7 +17,7 @@ const ProbationReminderPopup = ({ user, role, username, id, onClose }) => {
 
       try {
         const token = localStorage.getItem("accessToken");
-        const res = await axios.get("https://info-backend-omega.vercel.app/admin/probation-reminder", {
+        const res = await axios.get("https://info-backend-nine.vercel.app/admin/probation-reminder", {
           headers: { Authorization: `Bearer ${token}` }
         });
         

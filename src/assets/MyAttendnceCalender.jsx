@@ -21,11 +21,11 @@
 //     const fetchData = async () => {
 //       try {
 //         const [attRes, leaveRes, weeklyRes, holidayRes, regRes] = await Promise.all([
-//           axios.get(`https://info-backend-omega.vercel.app/attendance/${employeeId}`),
-//           axios.get(`https://info-backend-omega.vercel.app/leave/my/${employeeId}`),
-//           axios.get(`https://info-backend-omega.vercel.app/admin/weeklyoff/${new Date().getFullYear()}`),
-//           axios.get(`https://info-backend-omega.vercel.app/getHolidays`),
-//           axios.get(`https://info-backend-omega.vercel.app/attendance/regularization/my/${employeeId}`),
+//           axios.get(`https://info-backend-nine.vercel.app/attendance/${employeeId}`),
+//           axios.get(`https://info-backend-nine.vercel.app/leave/my/${employeeId}`),
+//           axios.get(`https://info-backend-nine.vercel.app/admin/weeklyoff/${new Date().getFullYear()}`),
+//           axios.get(`https://info-backend-nine.vercel.app/getHolidays`),
+//           axios.get(`https://info-backend-nine.vercel.app/attendance/regularization/my/${employeeId}`),
 //         ]);
 
 //         setWeeklyOff(weeklyRes.data.data?.saturdays || []);
@@ -252,14 +252,14 @@ function MyAttendanceCalendar({ employeeId }) {
       try {
         const [attRes, leaveRes, weeklyRes, holidayRes, regRes] =
           await Promise.all([
-            axios.get(`https://info-backend-omega.vercel.app/attendance/${employeeId}`),
-            axios.get(`https://info-backend-omega.vercel.app/leave/my/${employeeId}`),
+            axios.get(`https://info-backend-nine.vercel.app/attendance/${employeeId}`),
+            axios.get(`https://info-backend-nine.vercel.app/leave/my/${employeeId}`),
             axios.get(
-              `https://info-backend-omega.vercel.app/admin/weeklyoff/${new Date().getFullYear()}`,
+              `https://info-backend-nine.vercel.app/admin/weeklyoff/${new Date().getFullYear()}`,
             ),
-            axios.get(`https://info-backend-omega.vercel.app/getHolidays`),
+            axios.get(`https://info-backend-nine.vercel.app/getHolidays`),
             axios.get(
-              `https://info-backend-omega.vercel.app/attendance/regularization/my/${employeeId}`,
+              `https://info-backend-nine.vercel.app/attendance/regularization/my/${employeeId}`,
             ),
             
           ])

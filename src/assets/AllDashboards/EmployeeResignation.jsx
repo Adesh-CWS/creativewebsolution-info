@@ -110,7 +110,7 @@ function EmployeeResignation({ user }) {
 
   async function fetchUser() {
     try {
-      const response = await axios.get("https://info-backend-omega.vercel.app/me", {
+      const response = await axios.get("https://info-backend-nine.vercel.app/me", {
         headers: { Authorization: `Bearer ${token}` },
       });
       return response.data;
@@ -126,7 +126,7 @@ function EmployeeResignation({ user }) {
       if (!userData) return;
 
       const response = await axios.get(
-        `https://info-backend-omega.vercel.app/emp/info/${userData.employeeId}`,
+        `https://info-backend-nine.vercel.app/emp/info/${userData.employeeId}`,
         {
           headers: { Authorization: `Bearer ${token}` },
         },
@@ -151,7 +151,7 @@ function EmployeeResignation({ user }) {
       if (!userData) return;
 
       const response = await axios.get(
-        `https://info-backend-omega.vercel.app/resignation/${userData.employeeId}`,
+        `https://info-backend-nine.vercel.app/resignation/${userData.employeeId}`,
         {
           headers: { Authorization: `Bearer ${token}` },
         },
@@ -202,7 +202,7 @@ function EmployeeResignation({ user }) {
       };
 
       const response = await axios.post(
-        "https://info-backend-omega.vercel.app/resignation/apply",
+        "https://info-backend-nine.vercel.app/resignation/apply",
         payload,
         {
           headers: {
@@ -237,7 +237,7 @@ function EmployeeResignation({ user }) {
 
     try {
       const response = await axios.delete(
-        `https://info-backend-omega.vercel.app/cancel/resignation/${resignationId}`,
+        `https://info-backend-nine.vercel.app/cancel/resignation/${resignationId}`,
         {
           headers: { Authorization: `Bearer ${token}` },
         },

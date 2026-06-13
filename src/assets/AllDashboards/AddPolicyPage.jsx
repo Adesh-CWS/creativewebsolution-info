@@ -24,7 +24,7 @@ function AddPolicyPage() {
       if (file) {
         formData.append("pdf", file); // rutuja 03-04-26
       }
-      await axios.post("https://info-backend-omega.vercel.app/policy/create", formData);
+      await axios.post("https://info-backend-nine.vercel.app/policy/create", formData);
 
       alert("Policy created successfully");
       navigate(-1);

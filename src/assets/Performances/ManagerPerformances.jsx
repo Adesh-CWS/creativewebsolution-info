@@ -111,7 +111,7 @@ function ManagerPerformances() {
       return;
     }
 
-    fetch(`https://info-backend-omega.vercel.app/performance/manager/${managerId}`)
+    fetch(`https://info-backend-nine.vercel.app/performance/manager/${managerId}`)
       .then((res) => res.json())
       .then((data) => {
         console.log("Manager API response:", data);
@@ -140,7 +140,7 @@ function ManagerPerformances() {
 
   //     // 🔁 API CALL (example)
   //     await axios.put(
-  //       `https://info-backend-omega.vercel.app/performance/${selectedPerformance._id}`,
+  //       `https://info-backend-nine.vercel.app/performance/${selectedPerformance._id}`,
   //       payload,
   //     );
   //     // ✅ Update UI locally

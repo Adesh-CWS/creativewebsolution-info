@@ -37,7 +37,7 @@ function EmployeeFullAttendance() {
     const fetchHolidays = async () => {
       try {
         const token = localStorage.getItem("accessToken");
-        const response = await axios.get("https://info-backend-omega.vercel.app/getHolidays", {
+        const response = await axios.get("https://info-backend-nine.vercel.app/getHolidays", {
           headers: { Authorization: `Bearer ${token}` }
         });
         setHolidays(response.data);
@@ -75,7 +75,7 @@ function EmployeeFullAttendance() {
       try {
         const token = localStorage.getItem("accessToken");
         const currentYear = new Date().getFullYear();
-        const response = await axios.get(`https://info-backend-omega.vercel.app/admin/weeklyoff/${currentYear}`, {
+        const response = await axios.get(`https://info-backend-nine.vercel.app/admin/weeklyoff/${currentYear}`, {
           headers: { Authorization: `Bearer ${token}` }
         });
         setWeeklyOffConfig(response.data.data);
@@ -167,12 +167,12 @@ function EmployeeFullAttendance() {
         setLoading(true);
         const token = localStorage.getItem("accessToken");
         const authAxios = axios.create({
-          baseURL: "https://info-backend-omega.vercel.app",
+          baseURL: "https://info-backend-nine.vercel.app",
           headers: { Authorization: `Bearer ${token}` },
         });
 
         const empRes = await axios.get(
-          `https://info-backend-omega.vercel.app/employees/${empId}`,
+          `https://info-backend-nine.vercel.app/employees/${empId}`,
         );
         setEmployee(empRes.data);
 
@@ -709,7 +709,7 @@ const statusBg = {
       console.log("Fetching breaks for:", formattedDate);
 
       const res = await axios.get(
-        `https://info-backend-omega.vercel.app/api/break/admin/${empId}`,
+        `https://info-backend-nine.vercel.app/api/break/admin/${empId}`,
         {
           headers: { Authorization: `Bearer ${token}` },
           params: { date: formattedDate },

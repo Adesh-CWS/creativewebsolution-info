@@ -139,7 +139,7 @@ const fetchTLResignations = async () => {
     if (!teamLeadId) return;
 
     const response = await axios.get(
-      `https://info-backend-omega.vercel.app/${teamLeadId}/members`,
+      `https://info-backend-nine.vercel.app/${teamLeadId}/members`,
       {
         headers: {
           Authorization: `Bearer ${token}`,
@@ -203,7 +203,7 @@ setFilteredRequests(sorted);
       }
 
       const response = await axios.delete(
-        `https://info-backend-omega.vercel.app/cancel/resignation/${resignationId}`,
+        `https://info-backend-nine.vercel.app/cancel/resignation/${resignationId}`,
         {
           headers: { Authorization: `Bearer ${token}` },
         },
@@ -245,7 +245,7 @@ setFilteredRequests(sorted);
       };
 
       const response = await axios.put(
-        `https://info-backend-omega.vercel.app/resignation/${selected.originalData.resignationId}`,
+        `https://info-backend-nine.vercel.app/resignation/${selected.originalData.resignationId}`,
         payload,
         {
           headers: {
@@ -297,7 +297,7 @@ setFilteredRequests(sorted);
       const token = getToken();
 
       const response = await axios.post(
-        "https://info-backend-omega.vercel.app/resignation/apply",
+        "https://info-backend-nine.vercel.app/resignation/apply",
         {
           reason: applyForm.reason,
           comments: applyForm.comments,
@@ -330,7 +330,7 @@ setFilteredRequests(sorted);
       if (!empId) return;
 
       const response = await axios.get(
-        `https://info-backend-omega.vercel.app/resignation/${empId}`,
+        `https://info-backend-nine.vercel.app/resignation/${empId}`,
         {
           headers: {
             Authorization: `Bearer ${token}`,

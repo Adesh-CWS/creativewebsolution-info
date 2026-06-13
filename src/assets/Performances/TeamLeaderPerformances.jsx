@@ -108,7 +108,7 @@ function TeamLeaderPerformances() {
     setIsLoading(true);
     try {
       const response = await fetch(
-        `https://info-backend-omega.vercel.app/performance/team-leader/${teamLeaderId}`,
+        `https://info-backend-nine.vercel.app/performance/team-leader/${teamLeaderId}`,
         {
           headers: {
             Authorization: `Bearer ${localStorage.getItem("accessToken")}`,
@@ -148,7 +148,7 @@ function TeamLeaderPerformances() {
       };
 
       const response = await fetch(
-        `https://info-backend-omega.vercel.app/performance/team-leader/${selectedPerformance._id}`,
+        `https://info-backend-nine.vercel.app/performance/team-leader/${selectedPerformance._id}`,
         {
           method: "PUT",
           headers: {

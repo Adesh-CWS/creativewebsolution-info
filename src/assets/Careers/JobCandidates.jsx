@@ -127,7 +127,7 @@ useEffect(() => {
 
 
 useEffect(() => {
-  fetch(`https://info-backend-omega.vercel.app/api/apply/job/${jobId}`)
+  fetch(`https://info-backend-nine.vercel.app/api/apply/job/${jobId}`)
     .then(res => res.json())
     .then(data => {
       const list = Array.isArray(data)
@@ -143,7 +143,7 @@ useEffect(() => {
 
 
 async function handleStatusChange(applicationId, newStatus) {
-  await axios.put(`https://info-backend-omega.vercel.app/api/apply/${applicationId}`, {
+  await axios.put(`https://info-backend-nine.vercel.app/api/apply/${applicationId}`, {
     status: newStatus,
   });
 

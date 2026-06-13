@@ -13,7 +13,7 @@ const TaskNotification = ({ userId }) => {
 
     try {
       const res = await axios.get(
-        `https://info-backend-omega.vercel.app/task-notifications/${userId}`,
+        `https://info-backend-nine.vercel.app/task-notifications/${userId}`,
       );
 
       const notificationsArray = res.data;
@@ -35,7 +35,7 @@ const TaskNotification = ({ userId }) => {
 
   const handleNotificationClick = async (n) => {
     try {
-      await axios.put(`https://info-backend-omega.vercel.app/tasknotifications/${n._id}/read`);
+      await axios.put(`https://info-backend-nine.vercel.app/tasknotifications/${n._id}/read`);
 
       setNotifications((prev) =>
         prev.map((item) =>

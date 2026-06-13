@@ -488,7 +488,7 @@ const trapFocus = (e) => {
 
   useEffect(() => {
     axios
-      .get("https://info-backend-omega.vercel.app/managers/list")
+      .get("https://info-backend-nine.vercel.app/managers/list")
       .then((res) => setManagerList(res.data || []))
       .catch((err) => console.error(err));
   }, []);
@@ -843,7 +843,7 @@ if (statusName === "Delayed") {
 
     const fetchTasks = async () => {
       try {
-        const res = await axios.get(`https://info-backend-omega.vercel.app/tasks/${managerId}`);
+        const res = await axios.get(`https://info-backend-nine.vercel.app/tasks/${managerId}`);
 
         setAllTasks(res.data.tasks || []);
       } catch (error) {
@@ -861,7 +861,7 @@ useEffect(() => {
       const userId =
         user?._id || JSON.parse(localStorage.getItem("activeUser"))?._id;
 
-      const res = await axios.get(`https://info-backend-omega.vercel.app/${userId}/projects`);
+      const res = await axios.get(`https://info-backend-nine.vercel.app/${userId}/projects`);
 
       console.log("Projects API:", res.data);
 
@@ -882,7 +882,7 @@ useEffect(() => {
 async function fetchRequiredDetails() {
   try {
     // Tasks
-    const taskResponse = await axios.get(`https://info-backend-omega.vercel.app/tasks/${user._id}`);
+    const taskResponse = await axios.get(`https://info-backend-nine.vercel.app/tasks/${user._id}`);
     const tasks = (taskResponse.data.tasks || []).
       map(({ _id, taskName, projectName, status, assignedTo, dateOfExpectedCompletion }) => ({
         _id, taskName, projectName, status, assignedTo, dateOfExpectedCompletion,
@@ -890,7 +890,7 @@ async function fetchRequiredDetails() {
 
     // Projects
     const projectsResponse = await axios.get(
-      `https://info-backend-omega.vercel.app/${user._id}/projects`
+      `https://info-backend-nine.vercel.app/${user._id}/projects`
     );
 
     const projects = projectsResponse.data.projects.map((item) => {
@@ -957,7 +957,7 @@ const calculateStatus = (project) => {
       if (!user?._id) return;
   
       try {
-        const response = await fetch(`https://info-backend-omega.vercel.app/${user._id}/members`);
+        const response = await fetch(`https://info-backend-nine.vercel.app/${user._id}/members`);
         const data = await response.json();
   
         if (data.success) {

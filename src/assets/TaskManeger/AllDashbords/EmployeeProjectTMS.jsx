@@ -35,7 +35,7 @@ function EmployeeProjectTMS({ employeeId }) {
       setError(null);
 
       const response = await axios.get(
-        `https://info-backend-omega.vercel.app/projects/employee/${employeeId}`,
+        `https://info-backend-nine.vercel.app/projects/employee/${employeeId}`,
       );
 
       if (response.data.success && response.data.projects) {

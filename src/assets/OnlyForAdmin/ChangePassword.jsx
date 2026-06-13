@@ -55,7 +55,7 @@ function ChangePassword() {
       setPasswordLoading(true);
       const accessToken = localStorage.getItem("accessToken"); // from your login response
       const res = await axios.post(
-        "https://info-backend-omega.vercel.app/change-password",
+        "https://info-backend-nine.vercel.app/change-password",
         {
           currentPassword,
           newPassword,

@@ -70,7 +70,7 @@ const modalRef = useRef(null);
       const token = localStorage.getItem("accessToken");
 
       const res = await axios.put(
-        `https://info-backend-omega.vercel.app/events/${eventData._id}`,
+        `https://info-backend-nine.vercel.app/events/${eventData._id}`,
         { name, date }, // ✅ FIXED
         {
           headers: {

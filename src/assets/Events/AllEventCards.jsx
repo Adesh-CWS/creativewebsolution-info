@@ -17,7 +17,7 @@ function AllEventsCards() {
       try {
         const token = localStorage.getItem("accessToken"); // Auth token if required
         const res = await axios.get(
-          "https://info-backend-omega.vercel.app/events-for-employee",
+          "https://info-backend-nine.vercel.app/events-for-employee",
           {
             headers: {
               Authorization: `Bearer ${token}`,

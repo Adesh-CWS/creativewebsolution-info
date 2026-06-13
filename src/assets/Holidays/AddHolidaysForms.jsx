@@ -95,7 +95,7 @@ const modalRef = useRef(null);
     try {
       const token = localStorage.getItem("accessToken");
       const res = await axios.post(
-        "https://info-backend-omega.vercel.app/holidays",
+        "https://info-backend-nine.vercel.app/holidays",
         { name, date },
         { headers: { Authorization: `Bearer ${token}` } },
       );

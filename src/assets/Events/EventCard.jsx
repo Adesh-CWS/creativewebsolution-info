@@ -15,7 +15,7 @@ const EventCard = () => {
       try {
         const token = localStorage.getItem("accessToken");
         const authAxios = axios.create({
-          baseURL: "https://info-backend-omega.vercel.app",
+          baseURL: "https://info-backend-nine.vercel.app",
           headers: { Authorization: `Bearer ${token}` },
         });
 

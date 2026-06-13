@@ -72,7 +72,7 @@ function EditHolidayForm({ holidayData, onUpdate, onClose }) {
   //     const token = localStorage.getItem("accessToken");
 
   //     const res = await axios.put(
-  //       `https://info-backend-omega.vercel.app/holidays/${holidayData._id}`, // ✅ FIXED
+  //       `https://info-backend-nine.vercel.app/holidays/${holidayData._id}`, // ✅ FIXED
   //       { name, date },
   //       {
   //         headers: { Authorization: `Bearer ${token}` },
@@ -99,7 +99,7 @@ function EditHolidayForm({ holidayData, onUpdate, onClose }) {
     const token = localStorage.getItem("accessToken");
 
     const res = await axios.put(
-      `https://info-backend-omega.vercel.app/holidays/${holidayData._id}`,
+      `https://info-backend-nine.vercel.app/holidays/${holidayData._id}`,
       { name, date },
       {
         headers: { Authorization: `Bearer ${token}` },

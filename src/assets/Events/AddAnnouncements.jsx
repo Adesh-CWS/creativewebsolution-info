@@ -141,7 +141,7 @@ const modalRef = useRef(null);
       formData.append("image", image);
 
       const response = await axios.post(
-        "https://info-backend-omega.vercel.app/announcements/",
+        "https://info-backend-nine.vercel.app/announcements/",
         formData,
         {
           headers: {

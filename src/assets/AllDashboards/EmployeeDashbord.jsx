@@ -40,7 +40,7 @@ function EmployeeDashboard({ user }) {
   const token = localStorage.getItem("accessToken");
 
   const authAxios = axios.create({
-    baseURL: "https://info-backend-omega.vercel.app",
+    baseURL: "https://info-backend-nine.vercel.app",
     headers: { Authorization: `Bearer ${token}` },
   });
 
@@ -274,9 +274,9 @@ if (hrs < 4) {
     const fetchData = async () => {
       try {
         const [leaveRes, regRes] = await Promise.all([
-          axios.get(`https://info-backend-omega.vercel.app/leave/my/${user._id}`),
+          axios.get(`https://info-backend-nine.vercel.app/leave/my/${user._id}`),
           axios.get(
-            `https://info-backend-omega.vercel.app/attendance/regularization/my/${user._id}`,
+            `https://info-backend-nine.vercel.app/attendance/regularization/my/${user._id}`,
           ),
         ]);
 

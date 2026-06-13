@@ -68,7 +68,7 @@ function MyAttendance({ employeeId }) {
     if (selectedRecord?.leaveRef?.reportingManager) {
       axios
         .get(
-          `https://info-backend-omega.vercel.app/users/${selectedRecord.leaveRef.reportingManager}`,
+          `https://info-backend-nine.vercel.app/users/${selectedRecord.leaveRef.reportingManager}`,
         )
         .then((res) => setManager(res.data))
         .catch((err) => console.error("Error fetching manager:", err));
@@ -82,14 +82,14 @@ function MyAttendance({ employeeId }) {
      
         const [attRes, leaveRes, weeklyRes, holidayRes, regRes, lateRes] =
   await Promise.all([
-    axios.get(`https://info-backend-omega.vercel.app/attendance/${employeeId}`),
-    axios.get(`https://info-backend-omega.vercel.app/leave/my/${employeeId}`),
+    axios.get(`https://info-backend-nine.vercel.app/attendance/${employeeId}`),
+    axios.get(`https://info-backend-nine.vercel.app/leave/my/${employeeId}`),
     axios.get(
-      `https://info-backend-omega.vercel.app/admin/weeklyoff/${new Date().getFullYear()}`
+      `https://info-backend-nine.vercel.app/admin/weeklyoff/${new Date().getFullYear()}`
     ),
-    axios.get(`https://info-backend-omega.vercel.app/getHolidays`),
+    axios.get(`https://info-backend-nine.vercel.app/getHolidays`),
     axios.get(
-      `https://info-backend-omega.vercel.app/attendance/regularization/my/${employeeId}`
+      `https://info-backend-nine.vercel.app/attendance/regularization/my/${employeeId}`
     ),
   
   ]);
@@ -939,7 +939,7 @@ if (
     try {
       const token = localStorage.getItem("accessToken");
       const authAxios = axios.create({
-        baseURL: "https://info-backend-omega.vercel.app",
+        baseURL: "https://info-backend-nine.vercel.app",
         headers: { Authorization: `Bearer ${token}` },
       });
 
@@ -1092,7 +1092,7 @@ if (
     try {
       const token = localStorage.getItem("accessToken");
       const authAxios = axios.create({
-        baseURL: "https://info-backend-omega.vercel.app",
+        baseURL: "https://info-backend-nine.vercel.app",
         headers: { Authorization: `Bearer ${token}` },
       });
 
@@ -1161,7 +1161,7 @@ if (
   const token = localStorage.getItem("accessToken");
 
   const authAxios = axios.create({
-    baseURL: "https://info-backend-omega.vercel.app",
+    baseURL: "https://info-backend-nine.vercel.app",
     headers: { Authorization: `Bearer ${token}` },
   });
 
@@ -1322,7 +1322,7 @@ if (
     const fetchBreaks = async () => {
       try {
         const token = localStorage.getItem("accessToken");
-        const res = await axios.get("https://info-backend-omega.vercel.app/api/break/my", {
+        const res = await axios.get("https://info-backend-nine.vercel.app/api/break/my", {
           headers: { Authorization: `Bearer ${token}` },
         });
         setBreakData(res.data);

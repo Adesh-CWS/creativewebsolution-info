@@ -162,7 +162,7 @@ const [notifications, setNotifications] = useState([]);
 
     let isMounted = true;
     axios
-      .get("https://info-backend-omega.vercel.app/me", {
+      .get("https://info-backend-nine.vercel.app/me", {
         headers: { Authorization: `Bearer ${token}` },
       })
       .then((res) => {
@@ -201,7 +201,7 @@ const [notifications, setNotifications] = useState([]);
 
     try {
       const res = await axios.get(
-        `https://info-backend-omega.vercel.app/notifications/${user._id}`
+        `https://info-backend-nine.vercel.app/notifications/${user._id}`
       );
 
       const fifteenDaysAgo = new Date();
@@ -272,7 +272,7 @@ const [notifications, setNotifications] = useState([]);
       const refreshToken = localStorage.getItem("refreshToken");
 
       await axios.post(
-        "https://info-backend-omega.vercel.app/logout",
+        "https://info-backend-nine.vercel.app/logout",
         { refreshToken }
       );
       

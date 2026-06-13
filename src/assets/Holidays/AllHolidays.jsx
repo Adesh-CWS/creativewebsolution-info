@@ -31,7 +31,7 @@ function AllHolidays() {
 
     try {
       const token = localStorage.getItem("accessToken");
-      await axios.delete(`https://info-backend-omega.vercel.app/holidays/${id}`, {
+      await axios.delete(`https://info-backend-nine.vercel.app/holidays/${id}`, {
         headers: { Authorization: `Bearer ${token}` },
       });
 

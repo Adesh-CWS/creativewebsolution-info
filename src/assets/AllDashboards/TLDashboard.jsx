@@ -181,12 +181,12 @@ useEffect(() => {
   const fetchData = async () => {
     try {
       const leavesRes = await axios.get(
-        `https://info-backend-omega.vercel.app/leave/team-leader/${user._id}`,
+        `https://info-backend-nine.vercel.app/leave/team-leader/${user._id}`,
       );
       setLeaves(leavesRes.data.leaves || []);
       
       const regRes = await axios.get(
-        `https://info-backend-omega.vercel.app/regularization/team-leader/${user._id}`,
+        `https://info-backend-nine.vercel.app/regularization/team-leader/${user._id}`,
       );
   
       // ✅ Get the requests array from response
@@ -291,7 +291,7 @@ useEffect(() => {
     }
 
     await axios.put(
-      `https://info-backend-omega.vercel.app/leave/${leaveId}/status`,
+      `https://info-backend-nine.vercel.app/leave/${leaveId}/status`,
       {
         status,
         userId: user._id,
@@ -327,7 +327,7 @@ useEffect(() => {
       localStorage.getItem("accessToken");
 
     await axios.put(
-      `https://info-backend-omega.vercel.app/attendance/regularization/${attendanceId}/status`,
+      `https://info-backend-nine.vercel.app/attendance/regularization/${attendanceId}/status`,
       {
         status,
         actionReason:

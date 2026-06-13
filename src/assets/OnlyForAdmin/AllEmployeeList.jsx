@@ -177,7 +177,7 @@ useEffect(() => {
       const token = localStorage.getItem("accessToken");
   
       await axios.delete(
-        `https://info-backend-omega.vercel.app/soft/deleteEmployee/${id}`,
+        `https://info-backend-nine.vercel.app/soft/deleteEmployee/${id}`,
         {
           headers: { Authorization: `Bearer ${token}` },
         }
@@ -221,7 +221,7 @@ useEffect(() => {
     try {
       const token = localStorage.getItem("accessToken");
       const res = await axios.delete(
-        `https://info-backend-omega.vercel.app/deleteEmployee/${id}`,
+        `https://info-backend-nine.vercel.app/deleteEmployee/${id}`,
         {
           headers: { Authorization: `Bearer ${token}` },
         },
@@ -265,7 +265,7 @@ useEffect(() => {
     const fetchEmployees = async () => {
       try {
         const token = localStorage.getItem("accessToken");
-        const res = await axios.get("https://info-backend-omega.vercel.app/getAllEmployees", {
+        const res = await axios.get("https://info-backend-nine.vercel.app/getAllEmployees", {
           headers: { Authorization: `Bearer ${token}` },
         });
         //Geetanjali
@@ -317,7 +317,7 @@ useEffect(() => {
     try {
       const token = localStorage.getItem("accessToken");
       await axios.put(
-        `https://info-backend-omega.vercel.app/users/${selectedEmployee._id}/assign-manager`,
+        `https://info-backend-nine.vercel.app/users/${selectedEmployee._id}/assign-manager`,
         { managerId: selectedManagerId },
         { headers: { Authorization: `Bearer ${token}` } },
       );
@@ -366,7 +366,7 @@ useEffect(() => {
     try {
       const token = localStorage.getItem("accessToken");
       await axios.put(
-        `https://info-backend-omega.vercel.app/assignMd/${selectedManagerForMd._id}`,
+        `https://info-backend-nine.vercel.app/assignMd/${selectedManagerForMd._id}`,
         { mdId: selectedMdId },
         { headers: { Authorization: `Bearer ${token}` } }
       );

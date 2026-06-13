@@ -27,7 +27,7 @@ function MangerDashbarodTMS() {
   const fetchUser = async () => {
     try {
       const token = localStorage.getItem("accessToken");
-      const res = await axios.get("https://info-backend-omega.vercel.app/me", {
+      const res = await axios.get("https://info-backend-nine.vercel.app/me", {
         headers: { Authorization: `Bearer ${token}` },
       });
       return res.data;
@@ -94,23 +94,23 @@ function MangerDashbarodTMS() {
 
         /* EMPLOYEES */
         const empRes = await axios.get(
-          `https://info-backend-omega.vercel.app/employees/manager/${user._id}`,
+          `https://info-backend-nine.vercel.app/employees/manager/${user._id}`,
         );
 
         /* PROJECTS */
         const projectRes = await axios.get(
-          `https://info-backend-omega.vercel.app/api/projects/manager/${user._id}`,
+          `https://info-backend-nine.vercel.app/api/projects/manager/${user._id}`,
         );
 
         /* TEAMS */
         const teamRes = await axios.get(
-          `https://info-backend-omega.vercel.app/api/teams/createdBy/${user._id}`,
+          `https://info-backend-nine.vercel.app/api/teams/createdBy/${user._id}`,
           { headers: { Authorization: `Bearer ${token}` } },
         );
 
         /* TASKS */
         const taskRes = await axios.get(
-          `https://info-backend-omega.vercel.app/manager/emp/task/${user._id}/`,
+          `https://info-backend-nine.vercel.app/manager/emp/task/${user._id}/`,
           {
             headers: { Authorization: `Bearer ${token}` },
           }
@@ -272,7 +272,7 @@ function MangerDashbarodTMS() {
         const token = localStorage.getItem("accessToken");
         
         const res = await axios.get(
-          `https://info-backend-omega.vercel.app/manager/${managerId}/available-employees`,
+          `https://info-backend-nine.vercel.app/manager/${managerId}/available-employees`,
           {
             headers: { Authorization: `Bearer ${token}` },
           }

@@ -91,7 +91,7 @@ const EmployeeTeamsTMS = ({ user }) => {
 
       try {
         const empCountRes = await axios.get(
-          "https://info-backend-omega.vercel.app/getEmployeeCount",
+          "https://info-backend-nine.vercel.app/getEmployeeCount",
           { headers },
         );
         totalMembers = empCountRes.data?.totalEmployees || 0;
@@ -101,9 +101,9 @@ const EmployeeTeamsTMS = ({ user }) => {
 
       Promise.all([
         fetch(
-          `https://info-backend-omega.vercel.app/api/teams/employee/${user._id}/teams`,
+          `https://info-backend-nine.vercel.app/api/teams/employee/${user._id}/teams`,
         ).then((res) => res.json()),
-        axios.get("https://info-backend-omega.vercel.app/getAllDepartments"),
+        axios.get("https://info-backend-nine.vercel.app/getAllDepartments"),
       ])
         .then(([teamRes, deptRes]) => {
           if (!teamRes.success) return;
